@@ -1,0 +1,198 @@
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f4f7f2;
+  color:#222;
+  line-height:1.6;
+}
+
+/* MENU */
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.7);
+  padding:15px;
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#8BC34A;
+}
+
+/* HEADER */
+
+header{
+  height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1600&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  color:white;
+  padding:20px;
+}
+
+.hero{
+  animation:fadeIn 2s ease;
+}
+
+.hero h1{
+  font-size:4rem;
+  margin-bottom:20px;
+  letter-spacing:2px;
+}
+
+.hero p{
+  font-size:1.3rem;
+  margin-bottom:30px;
+}
+
+/* BOTÃO */
+
+.btn{
+  display:inline-block;
+  padding:15px 35px;
+  background:#4CAF50;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#2e7d32;
+  transform:scale(1.05);
+}
+
+/* SEÇÕES */
+
+section{
+  padding:80px 10%;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.section-title h2{
+  color:#2e7d32;
+  font-size:2.5rem;
+}
+
+/* CARDS */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card h3{
+  margin-bottom:15px;
+  color:#388E3C;
+}
+
+/* IMPACTO */
+
+.impacto-box{
+  background:#dff3e2;
+  padding:50px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.impacto-box h2{
+  margin-bottom:20px;
+  color:#1b5e20;
+}
+
+.contador{
+  font-size:4rem;
+  font-weight:bold;
+  color:#2e7d32;
+}
+
+/* FOOTER */
+
+footer{
+  background:#1b1b1b;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+  nav ul{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .hero h1{
+    font-size:2.5rem;
+  }
+
+}
